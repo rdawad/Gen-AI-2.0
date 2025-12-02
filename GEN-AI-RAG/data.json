@@ -1,0 +1,47 @@
+[
+    {
+        "id": "1",
+        "text": "Python is a versatile programming language known for its readability and wide range of applications, from web development to data science."
+    },
+    {
+        "id": "2",
+        "text": "Machine learning is a subset of artificial intelligence that focuses on building systems that can learn from and make decisions based on data."
+    },
+    {
+        "id": "3",
+        "text": "Natural language processing (NLP) is a field of AI that focuses on the interaction between computers and humans through natural language."
+    },
+    {
+        "id": "4",
+        "text": "Deep learning is a specialized area of machine learning that uses neural networks with many layers to model complex patterns in data."
+    },
+    {
+        "id": "5",
+        "text": "Data science involves using scientific methods, processes, algorithms, and systems to extract knowledge and insights from structured and unstructured data."
+    },
+    {
+        "id": "6",
+        "text": "APIs (Application Programming Interfaces) allow different software applications to communicate with each other, enabling integration and functionality sharing."
+    },
+    {
+        "id": "7",
+        "text": "Cloud computing provides on-demand computing resources over the internet, allowing for scalable and flexible IT solutions."
+    },
+    {
+        "id": "8",
+        "text": "Version control systems like Git help developers track changes in code, collaborate with others, and manage project history effectively."
+    },
+    {
+        "id": "9",
+        "text": "Containerization technologies like Docker enable developers to package applications and their dependencies into portable containers for consistent deployment across different environments."
+    },
+    {
+        "id": "10",
+        "text": "Cybersecurity involves protecting computer systems and networks from digital attacks, unauthorized access, and data breaches."
+    },
+    {
+        "id": "11",
+        "text": "Ravi sghgssravi is a computer scientist known for his contributions to artificial intelligence and machine learning research."
+    }
+
+]
